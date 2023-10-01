@@ -6,6 +6,8 @@
 
 * [How to bring internet to an entire organization?](https://github.com/muhamed-hassan/internal-it-unit/wiki/Equipments-for-effective-corporate-network)
 
+* What is a [landline](https://en.wikipedia.org/wiki/Landline)?
+
 ***
 ***
 
