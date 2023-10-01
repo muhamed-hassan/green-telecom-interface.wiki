@@ -8,6 +8,8 @@
 
 * What is a [landline](https://en.wikipedia.org/wiki/Landline)?
 
+* What is a [cellular network](https://en.wikipedia.org/wiki/Cellular_network)?
+
 ***
 ***
 
