@@ -5,3 +5,10 @@
 * [How to bring internet for your home?](https://github.com/muhamed-hassan/safe_planet/wiki/Wireless-Routers)
 
 * [How to bring internet to an entire organization?](https://github.com/muhamed-hassan/internal-it-unit/wiki/Equipments-for-effective-corporate-network)
+
+***
+***
+
+![catagory_satellite_banner](https://github.com/muhamed-hassan/green-telecom-interface/assets/17825804/e3e9313c-9fe1-48cc-959a-e066ee536028)
+
+![Eutelsat_TOPImage](https://github.com/muhamed-hassan/green-telecom-interface/assets/17825804/89c6ba21-7825-4251-a401-e4afe5836cc5)
