@@ -1,3 +1,5 @@
+![dg7v8px-87f23ab3-7ce0-4865-857d-6269ad651cc4](https://github.com/user-attachments/assets/1d6d2bad-8d08-46e4-a099-68d2249ca6f8)
+
 # Useful things in life:
 
 * [Routers](https://github.com/muhamed-hassan/internal-it-unit/wiki/Green-routers-in-the-future-%F0%9F%A4%94) with clean logical useful design
