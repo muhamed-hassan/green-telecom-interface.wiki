@@ -9,3 +9,8 @@ Acceptable Internet experience is when you can open a website as accessing a fol
 In simple English no fucken misery lagging.
 
 Stable communication in landlines and cell phones. There is no fucken shit called no-telecommunication-coverage for landline or cell phone.
+
+***
+***
+
+![stats_by_capsizedhorizons_di4nze3-414w-2x](https://github.com/user-attachments/assets/7825bf55-46b2-4394-ac7d-986c9b369818)
