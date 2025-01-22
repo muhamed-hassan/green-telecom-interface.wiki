@@ -15,3 +15,5 @@ Stable communication in landlines and cell phones. There is no fucken shit calle
 ### FYI:
 * [Cellular-lines 📱](https://en.wikipedia.org/wiki/Cellular_network) are the evolvement of [landlines ☎️](https://en.wikipedia.org/wiki/Landline).
 * [Landlines ☎️](https://en.wikipedia.org/wiki/Landline) should be established via wireless-technologies since the beginning using certain mechanisms similar to [Cellular-lines 📱](https://en.wikipedia.org/wiki/Cellular_network).
+
+![Internet-Explained](https://github.com/user-attachments/assets/cfa97481-7290-4a3d-948c-c56493ec0e27)
