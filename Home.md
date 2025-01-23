@@ -12,6 +12,8 @@
 
 * What is a [cellular network](https://en.wikipedia.org/wiki/Cellular_network)?
 
+![telecommunication](https://github.com/user-attachments/assets/6cc7fea5-f84e-4f1d-9152-05819d3ddbd0)
+
 ***
 ***
 
