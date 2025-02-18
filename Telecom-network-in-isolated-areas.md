@@ -1,0 +1,1 @@
+# Telecom application in isolated military areas as an internal network for communication:
