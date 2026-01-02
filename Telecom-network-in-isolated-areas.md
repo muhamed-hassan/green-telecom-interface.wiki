@@ -1,3 +1,7 @@
+![Computers_Anonymous_Hacker_Mask_on_Numeric_Code_Background_136232_23](https://github.com/user-attachments/assets/402b51af-2893-4b87-ad01-9c403f3ba01e)
+
+***
+
 # Telecom application in isolated military areas as an internal network for communication:
 
 ## Applying [CDMA technology](https://en.wikipedia.org/wiki/Code-division_multiple_access):
