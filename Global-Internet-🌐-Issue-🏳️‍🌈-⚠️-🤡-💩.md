@@ -1,5 +1,3 @@
-![the_shadow_legion_s_rise_by_socialgatheringstar_di1vwbj-fullview](https://github.com/user-attachments/assets/1803e4ab-7bb0-46a0-9445-2f4d66ee6c53)
-
 [Internet](https://en.wikipedia.org/wiki/Internet) shall be installed into houses in unlimited speed with unlimited download📥/upload📤 quota size utilizing [wireless-technologies](https://en.wikipedia.org/wiki/Wireless) from the satellite-receiver 📡 per country directly with reasonable monthly subscription because its a one of [human rights](https://en.wikipedia.org/wiki/Human_rights) but due to the current mother fuckers ignorants terrorists, this will be delayed a bit for around 1,000 years or so till the vanishment of those nomadic tribes and having a full control over their asses as always 😇 mates.
 
 Which means, no need to current useless wires who causes a lot of fake downtime issues 🤣. 
