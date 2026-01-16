@@ -1,7 +1,3 @@
-![canada_forest_and_ontario_river_during_fall_hd_nature-2560x1440](https://github.com/user-attachments/assets/e1dc4746-2981-4bfb-99cb-546edcb7a8be)
-
-***
-
 ![telecommunication](https://github.com/user-attachments/assets/6cc7fea5-f84e-4f1d-9152-05819d3ddbd0)
 
 ***
