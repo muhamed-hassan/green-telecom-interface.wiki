@@ -2,10 +2,6 @@
 
 ***
 
-# [Green routers](https://github.com/muhamed-hassan/internal-it-unit/wiki/Green-routers-in-the-future-%F0%9F%A4%94) with clean logical useful design
-
-***
-
 ![telecommunication](https://github.com/user-attachments/assets/6cc7fea5-f84e-4f1d-9152-05819d3ddbd0)
 
 ***
